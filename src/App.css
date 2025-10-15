@@ -1,38 +1,107 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+body{
+  background-color: #f2f6ff;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
 .App {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0, 0.1);
+  width: 100%;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1{
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+.input-box{
+  margin-bottom: 1.5rem;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+
+.gen {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.gen input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 1rem;
+}
+ 
+.button {
+  background-color: #5c54eb;
   color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
 }
 
-.App-link {
-  color: #61dafb;
+
+.button:hover {
+  background-color: #4338ca;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.extra{
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.extra input[type = "color"]{
+  width: 60px;
+  height: 35px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.extra input[type = "range"]{
+  width: 100%;
+}
+
+
+.output-box {
+  margin-top: 2rem;
+}
+
+.output-box img {
+  border: 5px solid #eee;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  max-width: 100%;
+}
+ 
+ button {
+  background: #16a34a;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+ 
+.output-box button:hover {
+  background: #15803d;
 }
