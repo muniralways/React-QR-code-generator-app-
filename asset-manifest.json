@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-QR-code-generator-app-/static/css/main.48943324.css",
+    "main.js": "/React-QR-code-generator-app-/static/js/main.7ae80efd.js",
+    "index.html": "/React-QR-code-generator-app-/index.html",
+    "main.48943324.css.map": "/React-QR-code-generator-app-/static/css/main.48943324.css.map",
+    "main.7ae80efd.js.map": "/React-QR-code-generator-app-/static/js/main.7ae80efd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48943324.css",
+    "static/js/main.7ae80efd.js"
+  ]
+}
